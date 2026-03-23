@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitral Dev</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FUNDO -->
+    <div class="caixa-video">
+        <!-- A máscara fica por cima para escurecer o vídeo se necessário -->
+        <div class="mascara"></div>
+
+        <video autoplay loop muted controls playsinline id="bg-video">
+            <!-- Vídeo para Desktop (Telas maiores que 1024px) -->
+            <source src="img/fundo-destopk.mp4" type="video/mp4" media="(min-width: 1024px)">
+
+            <!-- Vídeo para Mobile/Tablet (Padrão para telas menores) -->
+            <source  src="img/fundo.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="container">
+        <!-- CARTÃO DE PERFIL -->
+        <div class="profile-card">
+            <img src="img/foto profile.png" alt="luccas profile" class="profile-image">
+            <h1 class="profile-name">Luccas Koe</h1>
+            <p class="profile-description">Desenvolvedor Front-End | Criando soluções para seu négocio</p>
+
+            <a href="https://www.instagram.com/lk_devworks/" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/luccas-koe" target="_blank"><i
+                    class="bi bi-linkedin"></i></a>
+            <a href="https://github.com/luccaskoe" target="_blank"><i class="bi bi-github"></i></a>
+
+            <!-- Personagem anime que segue o mouse -->
+            <div class="anime-mascot" id="mascot">
+                <img src="img/yuji.png" alt="Mascote">
+            </div>
+        </div>
+
+        <!-- LINKS -->
+        <div class="links-container">
+            <a href="https://luccaskoe.github.io/Lk_DevWorks-Developer/" class="link-item"
+                style="background-image: url('images/backgrounds/bg1.jpg')">
+                <div class="link-overlay">
+                    <span> Portfólio </span>
+                </div>
+
+            </a>
+
+            <!-- <a href="https://seu-link.com" class="link-item"
+                style="background-image: url('images/backgrounds/bg2.jpg')">
+                <div class="link-overlay">
+                    <span>Projetos</span>
+                </div>
+            </a>-->
+
+            <a href="https://l.instagram.com/?u=https%3A%2F%2Fwa.me%2F%2B556596961459%3Ftext%3DOl%25C3%25A1%252C%2Bquero%2Bsaber%2Bmais%2Binforma%25C3%25A7%25C3%25B5es%2Bsobre%2Bseus%2Btrabalhos%253F%26utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnBGG6K-O60zRqIR448xVn_jD_tlG5u07hzus73p2FT9UAswT_zxXpBYvZHak_aem_XALE7gO6TZ7MdqsuZMa19A&e=AT7lUIMPgq6oop3nFvdkLBlZ_dteOBX8a4HJVQTgqvhGx5ehNGtx3tmjCa5KO-kI4zS9mpqm1LOzO3kjfnyQbYr0MZJbKgkrxvLrT-6gmrQxwS8N0H5LOhPmBQ"
+                class="link-item" style="background-image: url('images/backgrounds/bg3.jpg')">
+                <div class="link-overlay">
+                    <span>WhatsApp</span>
+                </div>
+            </a>
+
+            <a href="https://l.instagram.com/?u=https%3A%2F%2Fwww.tiktok.com%2F%40lk_devworks%3F_r%3D1%26_t%3DZS-944DOEdJTGc%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn5lOgMgyhgc5xbP0vfJ-x5Y8DIi_GmIUerfON6CsHAdvLxNQSTANFy7oAlYQ_aem_1pBJnAm2kKyA1GKJmgjCqg&e=AT7TSpNAlIR77q-PdrWAQDUScJa02JeiOo0RJCzLps6-qwnK0FQ-cZf3m0K7Lzq0W6JNzEeGdkZvAJ_zleIWaKPb3jtFIuJ_baP4DFPtKyu4iCrMh_GLVpAFlw"
+                class="link-item" style="background-image: url('images/backgrounds/bg3.jpg')">
+                <div class="link-overlay">
+                    <span>TikTok</span>
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
